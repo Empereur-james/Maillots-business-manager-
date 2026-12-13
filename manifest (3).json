@@ -1,0 +1,26 @@
+{
+  "name": "MAILLOT BUSINESS MANAGER",
+  "short_name": "Maillot Biz",
+  "description": "Gestion commerciale temps réel FIFO pour cinq associés",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#04070f",
+  "theme_color": "#070d19",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "./icon_192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
